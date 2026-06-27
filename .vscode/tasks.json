@@ -1,0 +1,39 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build-maccatalyst",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "${workspaceFolder}/WispinValley.csproj",
+        "-f",
+        "net9.0-maccatalyst",
+        "-c",
+        "Debug"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "run-maccatalyst",
+      "command": "dotnet",
+      "type": "process",
+      "args": [
+        "build",
+        "-t:Run",
+        "${workspaceFolder}/WispinValley.csproj",
+        "-f",
+        "net9.0-maccatalyst",
+        "-c",
+        "Debug"
+      ],
+      "group": "none",
+      "problemMatcher": "$msCompile"
+    }
+  ]
+}

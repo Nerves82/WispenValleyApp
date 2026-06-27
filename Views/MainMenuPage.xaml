@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:WispinValley.ViewModels"
+             x:Class="WispinValley.Views.MainMenuPage"
+             x:DataType="vm:MainMenuViewModel"
+             Title="Wispin Valley"
+             BackgroundColor="{StaticResource ValleyBackground}">
+
+    <Grid Padding="48" RowDefinitions="*,Auto,Auto,*" RowSpacing="24">
+        <VerticalStackLayout Grid.Row="1" Spacing="12" HorizontalOptions="Center">
+            <Label Text="Wispin Valley"
+                   FontSize="48"
+                   FontAttributes="Bold"
+                   TextColor="{StaticResource ValleyPrimary}"
+                   HorizontalOptions="Center" />
+            <Label Text="Spread your Wispin Dynasty across the valley."
+                   FontSize="18"
+                   TextColor="{StaticResource ValleyTextMuted}"
+                   HorizontalTextAlignment="Center" />
+        </VerticalStackLayout>
+
+        <VerticalStackLayout Grid.Row="2" Spacing="16" WidthRequest="360" HorizontalOptions="Center">
+            <Button Text="Resume Game"
+                    Command="{Binding ContinueGameCommand}"
+                    IsVisible="{Binding HasSavedGame}"
+                    BackgroundColor="{StaticResource ValleyPrimary}"
+                    TextColor="{StaticResource ValleyBackground}"
+                    FontSize="20"
+                    HeightRequest="56"
+                    CornerRadius="12" />
+            <Button Text="New Game (1 vs 1)"
+                    Command="{Binding StartGameCommand}"
+                    BackgroundColor="{StaticResource ValleyPrimary}"
+                    TextColor="{StaticResource ValleyBackground}"
+                    FontSize="20"
+                    HeightRequest="56"
+                    CornerRadius="12" />
+            <Button Text="Rules"
+                    Command="{Binding ShowRulesCommand}"
+                    BackgroundColor="{StaticResource ValleySecondary}"
+                    TextColor="{StaticResource ValleyPrimary}"
+                    FontSize="18"
+                    HeightRequest="52"
+                    CornerRadius="12" />
+        </VerticalStackLayout>
+    </Grid>
+</ContentPage>

@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run on Mac (Mac Catalyst)",
+      "type": "maui",
+      "request": "launch",
+      "preLaunchTask": "build-maccatalyst",
+      "projectPath": "${workspaceFolder}/WispinValley.csproj",
+      "targetFramework": "net9.0-maccatalyst"
+    },
+    {
+      "name": "Run on Mac (Terminal)",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "dotnet build -t:Run -f net9.0-maccatalyst -c Debug",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:WispinValley.ViewModels"
+             x:Class="WispinValley.Views.RulesPage"
+             x:DataType="vm:RulesViewModel"
+             Title="Rules"
+             BackgroundColor="{StaticResource ValleyBackground}">
+
+    <Grid RowDefinitions="Auto,*,Auto" Padding="32">
+        <Label Grid.Row="0"
+               Text="Rules"
+               FontSize="28"
+               FontAttributes="Bold"
+               TextColor="{StaticResource ValleyPrimary}"
+               Margin="0,0,0,16" />
+        <ScrollView Grid.Row="1">
+            <Label Text="{Binding RulesText}"
+                   FontSize="16"
+                   LineHeight="1.5"
+                   TextColor="{StaticResource ValleyText}" />
+        </ScrollView>
+        <Button Grid.Row="2"
+                Text="Back"
+                Command="{Binding BackCommand}"
+                BackgroundColor="{StaticResource ValleyPrimary}"
+                TextColor="{StaticResource ValleyBackground}"
+                HeightRequest="52"
+                CornerRadius="12"
+                Margin="0,16,0,0" />
+    </Grid>
+</ContentPage>

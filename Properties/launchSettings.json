@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "Mac Catalyst": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "framework": "net9.0-maccatalyst"
+    },
+    "Windows Machine": {
+      "commandName": "Project",
+      "nativeDebugging": false
+    }
+  }
+}
